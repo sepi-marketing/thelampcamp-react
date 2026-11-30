@@ -1,0 +1,478 @@
+{
+  "home": {
+    "testimonials": [
+      {
+        "content": "I love the clean restrooms!!! There is a community outdoor kitchen and fire pit. The sites are perfect size and it’s so close to the ocean, the trail made it easy to get there. We will definitely be back Good for backpackers",
+        "name": "Michelle Thorin",
+        "title": "Facebook"
+      },
+      {
+        "content": "One of my most favorite places to visit. Aaron, the camp host, has always been so helpful in making reservations, getting us information on local activities and/or addressing our camping needs. Such as, firewood, finding the dog wash, availability on the club house or the large group fire pit. Aaron is absolutely the best camp host Ive had the pleasure to work with. I think because of his hospitality we continue to pick Lamp Camp first over other locations. I absolutely love this location. It is ideally located to quickly be at Long Beach or Ocean Park. I can't wait to go back again and again!",
+        "name": "Missy Catt",
+        "title": "Facebook"
+      },
+      {
+        "content": "We always love the Lamp Camp! Great amenities like hot showers, clean bathrooms, and nice people!",
+        "name": "Sunshine Surface Nelson",
+        "title": "Facebook"
+      },
+      {
+        "content": "Beautiful spot every time I go! I usually hit up the LaMp Camp a few times a year and it never disappoints! A+ amenities, wonderful hosts and the people that camp here are always friendly! If you have a dog definitely bring them! Glad they have a second big bathroom and outdoor shower/kitchen closer to the tent sites! Always will recommend this place! Now they just need to sell beer/wine! Then I will never leave!",
+        "name": "Nikolai Alex",
+        "title": "Facebook"
+      }
+    ],
+    "progress": [
+      "elementor-title :: Location ::  :: ",
+      "elementor-progress-wrapper :: Great Location in Long Beach! 100% ::  :: 100",
+      "elementor-progress-bar :: Great Location in Long Beach! 100% :: 100 :: ",
+      "elementor-title :: Cleanliness ::  :: ",
+      "elementor-progress-wrapper :: Clean And Beautiful! 100% ::  :: 100",
+      "elementor-progress-bar :: Clean And Beautiful! 100% :: 100 :: ",
+      "elementor-title :: Service ::  :: ",
+      "elementor-progress-wrapper :: Amazing Customer Service 100% ::  :: 100",
+      "elementor-progress-bar :: Amazing Customer Service 100% :: 100 :: ",
+      "elementor-title :: Value ::  :: ",
+      "elementor-progress-wrapper :: The Best Campground In Town! 100% ::  :: 100",
+      "elementor-progress-bar :: The Best Campground In Town! 100% :: 100 :: "
+    ],
+    "stars": [
+      " Rated 4.5 out of 5 | Rated 4.5 out of 5"
+    ],
+    "textPath": [
+      " {\"text\":\"Long Beach, Washington\",\"link\":{\"url\":\"\",\"is_external\":\"\",\"nofollow\":\"\",\"custom_attributes\":\"\"},\"start_point\":{\"unit\":\"%\",\"size\":0,\"sizes\":[]}}"
+    ],
+    "iconLists": [],
+    "animated": [],
+    "icons": []
+  },
+  "our-tribe": {
+    "testimonials": [
+      {
+        "content": "The Best Campground In Town! The Lamp Camp was one of the best camp grounds I have ever stayed at. The location is perfect, with just a little stroll to the beach. The hosts are extremely friendly and make sure to tell you good morning or ask how your stay is going so far. The amenities are top notch as well! I am looking forward to coming back when the community fire pit and clubhouse are back open!!",
+        "name": "Sarah C",
+        "title": "",
+        "img": "https://thelampcamp.com/wp-content/uploads/2023/01/lighthouse-1.jpg"
+      }
+    ],
+    "progress": [
+      "elementor-title :: Location ::  :: ",
+      "elementor-progress-wrapper :: Great Location in Long Beach! ::  :: 100",
+      "elementor-progress-bar :: Great Location in Long Beach! :: 100 :: ",
+      "elementor-title :: Cleanliness ::  :: ",
+      "elementor-progress-wrapper :: Clean And Beautiful! ::  :: 100",
+      "elementor-progress-bar :: Clean And Beautiful! :: 100 :: ",
+      "elementor-title :: Service ::  :: ",
+      "elementor-progress-wrapper :: Amazing Customer Service ::  :: 100",
+      "elementor-progress-bar :: Amazing Customer Service :: 100 :: ",
+      "elementor-title :: Value ::  :: ",
+      "elementor-progress-wrapper :: The Best Campground In Town! ::  :: 100",
+      "elementor-progress-bar :: The Best Campground In Town! :: 100 :: "
+    ],
+    "stars": [
+      " Rated 4.5 out of 5 | Rated 4.5 out of 5"
+    ],
+    "textPath": [],
+    "iconLists": [],
+    "animated": [],
+    "icons": []
+  },
+  "amenities": {
+    "testimonials": [],
+    "progress": [],
+    "stars": [],
+    "textPath": [],
+    "iconLists": [],
+    "animated": [
+      "{\"marker\":\"underline_zigzag\",\"highlighted_text\":\"the Lamp Camp\",\"_animation_mobile\":\"fadeIn\",\"headline_style\":\"highlight\",\"loop\":\"yes\",\"highlight_animation_duration\":1200,\"highlight_iteration_delay\":8000} :: While staying at the Lamp Camp enjoy our entirely newly renovated RV Park, equipped with 30 RV and tent campsites. The property also offers several communal spaces for guests – an outdoor kitchen and dining area, a community lounge, outdoor fire pits, lawn games and more."
+    ],
+    "icons": []
+  },
+  "host-opportunities": {
+    "testimonials": [],
+    "progress": [],
+    "stars": [],
+    "textPath": [],
+    "iconLists": [],
+    "animated": [],
+    "icons": [],
+    "wpforms": [
+      {
+        "type": "divider",
+        "label": "",
+        "required": false,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "layout",
+        "label": "Full Name *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., Jane Doe",
+        "desc": ""
+      },
+      {
+        "type": "name",
+        "label": "Full Name *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., Jane Doe",
+        "desc": ""
+      },
+      {
+        "type": "phone",
+        "label": "Phone *",
+        "required": true,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "date-time",
+        "label": "Date of Birth *",
+        "required": true,
+        "options": [],
+        "placeholder": "MM/DD/YY",
+        "desc": ""
+      },
+      {
+        "type": "email",
+        "label": "Email *",
+        "required": true,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "address",
+        "label": "Address *",
+        "required": true,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "divider",
+        "label": "",
+        "required": false,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "layout",
+        "label": "Current Organization *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., ABC Corporation",
+        "desc": ""
+      },
+      {
+        "type": "name",
+        "label": "Current Organization *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., ABC Corporation",
+        "desc": ""
+      },
+      {
+        "type": "date-time",
+        "label": "Employment Start Date *",
+        "required": true,
+        "options": [],
+        "placeholder": "MM/DD/YY",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "Degree/Diploma *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., Bachelor's Degree",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "Professional Certifications *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., None",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "Job Title *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., Sales Associate",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "Reason for Leaving *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., Relocating to a different city",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "School Name *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., XYZ University",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "Relevant Training or Courses *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., Completed Sales Training Workshop",
+        "desc": ""
+      },
+      {
+        "type": "textarea",
+        "label": "Job Responsibilities and Achievements *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., Managed customer inquiries, achieved 20% sales growth.",
+        "desc": ""
+      },
+      {
+        "type": "layout",
+        "label": "Attach Resume/CV *",
+        "required": true,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "file-upload",
+        "label": "Attach Resume/CV *",
+        "required": true,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "file-upload",
+        "label": "Attach Cover Letter *",
+        "required": true,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "divider",
+        "label": "",
+        "required": false,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "layout",
+        "label": "Desired Position *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., Sales Manager",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "Desired Position *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., Sales Manager",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "Preferred Work Schedule *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., Monday to Friday, 9 am to 5 pm",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "Availability to Start *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., Immediately",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "Salary Expectations *",
+        "required": true,
+        "options": [],
+        "placeholder": "e.g., $50,000 per year",
+        "desc": ""
+      },
+      {
+        "type": "divider",
+        "label": "",
+        "required": false,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "layout",
+        "label": "Reference 1 Name",
+        "required": false,
+        "options": [],
+        "placeholder": "e.g., Jane Smith",
+        "desc": ""
+      },
+      {
+        "type": "name",
+        "label": "Reference 1 Name",
+        "required": false,
+        "options": [],
+        "placeholder": "e.g., Jane Smith",
+        "desc": ""
+      },
+      {
+        "type": "name",
+        "label": "Reference 2 Name",
+        "required": false,
+        "options": [],
+        "placeholder": "e.g., Mark Johnson",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "Relationship",
+        "required": false,
+        "options": [],
+        "placeholder": "e.g., Sales Manager",
+        "desc": ""
+      },
+      {
+        "type": "text",
+        "label": "Relationship",
+        "required": false,
+        "options": [],
+        "placeholder": "e.g., Former Colleague",
+        "desc": ""
+      },
+      {
+        "type": "phone",
+        "label": "Contact Information",
+        "required": false,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "phone",
+        "label": "Contact Information",
+        "required": false,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "divider",
+        "label": "",
+        "required": false,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "layout",
+        "label": "Are you legally authorized to work in the country? *",
+        "required": true,
+        "options": [
+          "Yes",
+          "No",
+          "Yes",
+          "No",
+          "Yes",
+          "No",
+          "Yes",
+          "No"
+        ],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "checkbox",
+        "label": "Are you legally authorized to work in the country? *",
+        "required": true,
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "checkbox",
+        "label": "Do you agree to the terms and conditions of employment *",
+        "required": true,
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "checkbox",
+        "label": "Have you ever been convicted of a felony? *",
+        "required": true,
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "checkbox",
+        "label": "Do you authorize a background check as part of the employment? *",
+        "required": true,
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "placeholder": "",
+        "desc": ""
+      },
+      {
+        "type": "date-time",
+        "label": "Date of Application *",
+        "required": true,
+        "options": [],
+        "placeholder": "",
+        "desc": ""
+      }
+    ],
+    "wpformsSubmit": "Submit"
+  },
+  "contact-us": {
+    "testimonials": [],
+    "progress": [],
+    "stars": [],
+    "textPath": [],
+    "iconLists": [],
+    "animated": [],
+    "icons": []
+  },
+  "guide-to-the-lamp-camp": {
+    "testimonials": [],
+    "progress": [],
+    "stars": [],
+    "textPath": [],
+    "iconLists": [],
+    "animated": [],
+    "icons": []
+  }
+}

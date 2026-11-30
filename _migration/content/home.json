@@ -1,0 +1,245 @@
+{
+  "url": "https://thelampcamp.com/",
+  "title": "Long Beach, Washington RV Park & Camp | The Lamp CampAccessibility ToolsIncrease TextDecrease TextGrayscaleHigh ContrastNegative ContrastLight BackgroundLinks UnderlineReadable FontReset",
+  "description": "The Lamp Camp is oceanside in beautiful Long Beach, Washington. Stay with us and unwind while you listen to the waves and take in the fresh air.",
+  "ogImage": "https://thelampcamp.com/wp-content/uploads/2023/01/cropped-cropped-TheLampCamp-NAVY-1-4-150x150-1.png",
+  "items": [
+    {
+      "type": "section",
+      "id": "a502d0c",
+      "bg": "https://thelampcamp.com/wp-content/uploads/2023/01/production-ID_5192705.mp4"
+    },
+    {
+      "type": "heading.default",
+      "id": "ca3cfed",
+      "headings": [
+        "H2: The Lamp Camp"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "8a7a8d7",
+      "headings": [
+        "H2: Is an Oceanside RV Park and Campground"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "602b7fb",
+      "text": [
+        "Nestled between the coastal forest and the dunes of the Pacific. Come enjoy the world’s longest beach and explore all that the Long Beach Peninsula has to offer."
+      ]
+    },
+    {
+      "type": "button.default",
+      "id": "eb57c89",
+      "links": [
+        {
+          "text": "Book Now",
+          "href": "https://lamp.bookmysites.com/reservations/checkout-availability"
+        }
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "a18c89b",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/lamp-camp-2.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "fb4863e",
+      "headings": [
+        "H2: Explore The Long Beach Peninsula"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "935ccc9",
+      "text": [
+        "At The Lamp Camp, we want our guests to meet each other. We have designed the shared spaces at our campground and RV Park to foster creativity, relaxation, and new friendships. Join us for days on the beach and nights around our community fire pit.",
+        "The Lamp Camp has 17 RV sites available and 13 dry sites for RV Travelers, Vanlife adventurers and good old-fashioned tent campers."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "bcfc35a",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/lamp-camp-3.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "319e448",
+      "headings": [
+        "H2: Amenities"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "a51a092",
+      "text": [
+        "Community Clubhouse with fireplace, game corner, lending library and cozy seating"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "8e9a62a",
+      "text": [
+        "Private Dune Path with access to the beach"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "2cab599",
+      "text": [
+        "Community Fire Pits firewood available for purchase"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "187f8ed",
+      "text": [
+        "Community Kitchen with two gas grills & a wood-fired oven"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "e679f79",
+      "text": [
+        "Free Wifi"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "305a0b7",
+      "text": [
+        "Community Herb Garden"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "91a5b33",
+      "text": [
+        "Newly Renovated Restrooms with hot showers (Deep Cleaned Multiple Times Daily)"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "c227243",
+      "text": [
+        "Picnic Tables at All Sites"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "f33efc9",
+      "headings": [
+        "H2: The Lamp Camp"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "ade27d5",
+      "text": [
+        "#1 of 8 campgrounds in Long Beach"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "1075728",
+      "headings": [
+        "H2: 4.5"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "bd0f66f",
+      "text": [
+        "A 30 site oceanside campground with space for tents, RVs, vans and car campers. This location is a dream for those exploring the Pacific Northwest with private access to 28 miles of sandy beach. With renovated bathrooms and a cozy woodfire-heated clubhouse, these grounds are perfect for campers to meet one another and share stories. Come camp at the lamp!"
+      ]
+    },
+    {
+      "type": "google_maps.default",
+      "id": "38b3a27",
+      "videos": [
+        "https://maps.google.com/maps?q=15301%20Pacific%20Way%2C%20Long%20Beach%2C%20Washington%2C%2098631&t=m&z=9&output=embed&iwloc=near"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "fcf57ff",
+      "headings": [
+        "H2: Gallery"
+      ]
+    },
+    {
+      "type": "image-carousel.default",
+      "id": "d486154",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-1.jpg",
+          "alt": "Gallery-1"
+        },
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-2.jpg",
+          "alt": "Gallery-2"
+        },
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-3.jpg",
+          "alt": "Gallery-3"
+        },
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-4.jpg",
+          "alt": "Gallery-4"
+        },
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-5.jpg",
+          "alt": "Gallery-5"
+        },
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-6.jpg",
+          "alt": "Gallery-6"
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "f1e3141",
+      "headings": [
+        "H2: Testimonials"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "a911a73",
+      "text": [
+        "Our Happy Clients"
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "5285538",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2024/03/qr-1024x1024.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "bb22201",
+      "text": [
+        "Share your incredible journey with us! Inspire others by sharing your positive experiences and incredible stories. Your voice can make a huge difference today."
+      ]
+    }
+  ]
+}

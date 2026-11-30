@@ -1,0 +1,65 @@
+{
+  "url": "https://thelampcamp.com/partners/",
+  "title": "Partners - The Lamp CampAccessibility ToolsIncrease TextDecrease TextGrayscaleHigh ContrastNegative ContrastLight BackgroundLinks UnderlineReadable FontReset",
+  "description": "One of the questions we get asked most often is whether we have trailers, RVs or vans for guests to rent. While we don’t rent out any of these rigs ourselves,",
+  "ogImage": "https://thelampcamp.com/wp-content/uploads/2023/01/partners-1.jpg",
+  "items": [
+    {
+      "type": "heading.default",
+      "id": "1c448b57",
+      "headings": [
+        "H2: Partners"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "6a0d3cc6",
+      "headings": [
+        "H2: RV & Van Rentals"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "5af14c54",
+      "text": [
+        "One of the questions we get asked most often is whether we have trailers, RVs or vans for guests to rent. While we don’t rent out any of these rigs ourselves, we have friends who do!",
+        "Big Paw Tours: Mark at Big Paw Tours has a range of camper experiences. Ask him about options for catered meal packages to go along with the rentals. This is a perfect option for anyone looking for a ready-made camping experience."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "7c1af099",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/partners-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "2d5fbca4",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/partners-2-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "4c1e0545",
+      "headings": [
+        "H2: Pickleball"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "56bfc934",
+      "text": [
+        "Switch up your game to enjoy a round of Pickelball during your visit to the The Lamp Camp! This facility’s tennis courts double as pickleball courts, making it easy to pick up the sport or host an upcoming tournament. As a Lamp Camp guest, enjoy a discounted rate of – $2. Don’t have a racquet? No problem! Guests can rent specific pickleball racquets at the center’s front desk.",
+        "Indoor Courts (noon – 2 pm) – The Lighthouse ResortOutdoor Courts (9 am – noon) – Ocean Park Pickleball"
+      ]
+    }
+  ]
+}

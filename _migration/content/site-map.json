@@ -1,0 +1,25 @@
+{
+  "url": "https://thelampcamp.com/site-map/",
+  "title": "Site Map - The Lamp CampAccessibility ToolsIncrease TextDecrease TextGrayscaleHigh ContrastNegative ContrastLight BackgroundLinks UnderlineReadable FontReset",
+  "description": "Site map",
+  "ogImage": "https://thelampcamp.com/wp-content/uploads/2024/03/Lamp-Camp_PROOF-01-approved-8-2-21-1024x399.jpg",
+  "items": [
+    {
+      "type": "heading.default",
+      "id": "9e12826",
+      "headings": [
+        "H2: Site map"
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "79b6b97",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2024/03/Lamp-Camp_PROOF-01-approved-8-2-21-1024x399.jpg",
+          "alt": ""
+        }
+      ]
+    }
+  ]
+}

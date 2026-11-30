@@ -1,0 +1,138 @@
+{
+  "url": "https://thelampcamp.com/host-opportunities/",
+  "title": "Host Opportunities - The Lamp CampAccessibility ToolsIncrease TextDecrease TextGrayscaleHigh ContrastNegative ContrastLight BackgroundLinks UnderlineReadable FontReset",
+  "description": "The Lamp Camp is looking for energetic, laid back host or host couple to come have some fun on the Long Beach Washington coast. The Lamp Camp is needing a",
+  "ogImage": "https://thelampcamp.com/wp-content/uploads/2023/01/cropped-cropped-TheLampCamp-NAVY-1-4-150x150-1.png",
+  "items": [
+    {
+      "type": "heading.default",
+      "id": "3e5fbbf",
+      "headings": [
+        "H2: Host Opportunities"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "e30012e",
+      "text": [
+        "The Lamp Camp is looking for energetic, laid back host or host couple to come have some fun on the Long Beach Washington coast. The Lamp Camp is needing a host or host couple to help 3 to 4 days a week in the daily care and some very light maintenance of the camp. Must be good with people, able to trouble shoot, and take reservations, and work a computer. Enjoy a full hook-up RV site with all utilities paid for, a laid back work environment, and a monthly salary. If you are interested or have any questions you can email me at [email protected] or call us at (360) 777-3949."
+      ],
+      "links": [
+        {
+          "text": "[email protected]",
+          "href": "/cdn-cgi/l/email-protection#a2c6c3d4cbc6e2d6cac7cec3cfd2c1c3cfd28cc1cdcf"
+        }
+      ]
+    },
+    {
+      "type": "wpforms.default",
+      "id": "8648101",
+      "headings": [
+        "H3: Personal Information",
+        "H3: Employment and Education",
+        "H3: Availability and Work Preferences",
+        "H3: References",
+        "H3: Consent and Agreement"
+      ],
+      "text": [
+        "Yes",
+        "No"
+      ],
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/plugins/wpforms/assets/images/submit-spin.svg",
+          "alt": "Loading"
+        }
+      ],
+      "form": [
+        "label  Full Name *",
+        "input[text] wpforms[fields][3] e.g., Jane Doe",
+        "label  Phone *",
+        "input[tel] wpforms[fields][5] ",
+        "label  Date of Birth *",
+        "input[text] wpforms[fields][4][date] MM/DD/YY",
+        "label  Email *",
+        "input[email] wpforms[fields][6] ",
+        "input[text] wpforms[fields][7][address1] ",
+        "label  Address Line 1",
+        "input[text] wpforms[fields][7][address2] ",
+        "label  Address Line 2",
+        "input[text] wpforms[fields][7][city] ",
+        "label  City",
+        "input[text] wpforms[fields][7][state] ",
+        "label  State / Province / Region",
+        "input[text] wpforms[fields][7][postal] ",
+        "label  Postal Code",
+        "select wpforms[fields][7][country] --- Select country ---AfghanistanAlbaniaAlgeriaAmerican SamoaAndorraAngolaAnguillaAntarcticaAntigua and BarbudaArgentinaArmeniaArubaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBermudaBhutanBolivia (Plurinational State of)Bonaire, Saint Eustatius and SabaBosnia and HerzegovinaBotswanaBouvet IslandBrazilBritish Indian Ocean TerritoryBrunei DarussalamBulgariaBurkina FasoBurundiCabo VerdeCambodiaCameroonCanadaCayman IslandsCentral African RepublicChadChileChinaChristmas IslandCocos (Keeling) IslandsColombiaComorosCongoCongo (Democratic Republic of the)Cook IslandsCosta RicaCroatiaCubaCuraçaoCyprusCzech RepublicCôte d'IvoireDenmarkDjiboutiDominicaDominican RepublicEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEswatini (Kingdom of)EthiopiaFalkland Islands (Malvinas)Faroe IslandsFijiFinlandFranceFrench GuianaFrench PolynesiaFrench Southern TerritoriesGabonGambiaGeorgiaGermanyGhanaGibraltarGreeceGreenlandGrenadaGuadeloupeGuamGuatemalaGuernseyGuineaGuinea-BissauGuyanaHaitiHeard Island and McDonald IslandsHondurasHong KongHungaryIcelandIndiaIndonesiaIran (Islamic Republic of)IraqIreland (Republic of)Isle of ManIsraelItalyJamaicaJapanJerseyJordanKazakhstanKenyaKiribatiKorea (Democratic People's Republic of)Korea (Republic of)KosovoKuwaitKyrgyzstanLao People's Democratic RepublicLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacaoMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMartiniqueMauritaniaMauritiusMayotteMexicoMicronesia (Federated States of)Moldova (Republic of)MonacoMongoliaMontenegroMontserratMoroccoMozambiqueMyanmarNamibiaNauruNepalNetherlandsNew CaledoniaNew ZealandNicaraguaNigerNigeriaNiueNorfolk IslandNorth Macedonia (Republic of)Northern Mariana IslandsNorwayOmanPakistanPalauPalestine (State of)PanamaPapua New GuineaParaguayPeruPhilippinesPitcairnPolandPortugalPuerto RicoQatarRomaniaRussian FederationRwandaRéunionSaint BarthélemySaint Helena, Ascension and Tristan da CunhaSaint Kitts and NevisSaint LuciaSaint Martin (French part)Saint Pierre and MiquelonSaint Vincent and the GrenadinesSamoaSan MarinoSao Tome and PrincipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSint Maarten (Dutch part)SlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth Georgia and the South Sandwich IslandsSouth SudanSpainSri LankaSudanSurinameSvalbard and Jan MayenSwedenSwitzerlandSyrian Arab RepublicTaiwan, Republic of ChinaTajikistanTanzania (United Republic of)ThailandTimor-LesteTogoTokelauTongaTrinidad and TobagoTunisiaTurkmenistanTurks and Caicos IslandsTuvaluTürkiyeUgandaUkraineUnited Arab EmiratesUnited Kingdom of Great Britain and Northern IrelandUnited States Minor Outlying IslandsUnited States of AmericaUruguayUzbekistanVanuatuVatican City StateVenezuela (Bolivarian Republic of)VietnamVirgin Islands (British)Virgin Islands (U.S.)Wallis and FutunaWestern SaharaYemenZambiaZimbabweÅland Islands",
+        "label  Country",
+        "label  Current Organization *",
+        "input[text] wpforms[fields][12] e.g., ABC Corporation",
+        "label  Employment Start Date *",
+        "input[text] wpforms[fields][14][date] MM/DD/YY",
+        "label  Degree/Diploma *",
+        "input[text] wpforms[fields][20] e.g., Bachelor's Degree",
+        "label  Professional Certifications *",
+        "input[text] wpforms[fields][22] e.g., None",
+        "label  Job Title *",
+        "input[text] wpforms[fields][13] e.g., Sales Associate",
+        "label  Reason for Leaving *",
+        "input[text] wpforms[fields][15] e.g., Relocating to a different city",
+        "label  School Name *",
+        "input[text] wpforms[fields][24] e.g., XYZ University",
+        "label  Relevant Training or Courses *",
+        "input[text] wpforms[fields][23] e.g., Completed Sales Training Workshop",
+        "label  Job Responsibilities and Achievements *",
+        "textarea wpforms[fields][16] e.g., Managed customer inquiries, achieved 20% sales growth.",
+        "label  Attach Resume/CV *",
+        "input[text] wpforms_598_17 ",
+        "label  Attach Cover Letter *",
+        "input[text] wpforms_598_19 ",
+        "label  Desired Position *",
+        "input[text] wpforms[fields][26] e.g., Sales Manager",
+        "label  Preferred Work Schedule *",
+        "input[text] wpforms[fields][28] e.g., Monday to Friday, 9 am to 5 pm",
+        "label  Availability to Start *",
+        "input[text] wpforms[fields][27] e.g., Immediately",
+        "label  Salary Expectations *",
+        "input[text] wpforms[fields][29] e.g., $50,000 per year",
+        "label  Reference 1 Name",
+        "input[text] wpforms[fields][33] e.g., Jane Smith",
+        "label  Reference 2 Name",
+        "input[text] wpforms[fields][36] e.g., Mark Johnson",
+        "label  Relationship",
+        "input[text] wpforms[fields][34] e.g., Sales Manager",
+        "label  Relationship",
+        "input[text] wpforms[fields][37] e.g., Former Colleague",
+        "label  Contact Information",
+        "input[tel] wpforms[fields][35] ",
+        "label  Contact Information",
+        "input[tel] wpforms[fields][38] ",
+        "input[checkbox] wpforms[fields][40][] ",
+        "label  Yes",
+        "input[checkbox] wpforms[fields][40][] ",
+        "label  No",
+        "input[checkbox] wpforms[fields][44][] ",
+        "label  Yes",
+        "input[checkbox] wpforms[fields][44][] ",
+        "label  No",
+        "input[checkbox] wpforms[fields][41][] ",
+        "label  Yes",
+        "input[checkbox] wpforms[fields][41][] ",
+        "label  No",
+        "input[checkbox] wpforms[fields][43][] ",
+        "label  Yes",
+        "input[checkbox] wpforms[fields][43][] ",
+        "label  No",
+        "label  Date of Application *",
+        "input[text] wpforms[fields][46][date] ",
+        "input[text] g-recaptcha-hidden ",
+        "input[hidden] wpforms[id] ",
+        "input[hidden] page_title ",
+        "input[hidden] page_url ",
+        "input[hidden] url_referer ",
+        "input[hidden] page_id ",
+        "input[hidden] wpforms[post_id] "
+      ]
+    }
+  ]
+}

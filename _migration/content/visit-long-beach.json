@@ -1,0 +1,607 @@
+{
+  "url": "https://thelampcamp.com/visit-long-beach/",
+  "title": "Visit Long Beach | The Lamp CampAccessibility ToolsIncrease TextDecrease TextGrayscaleHigh ContrastNegative ContrastLight BackgroundLinks UnderlineReadable FontReset",
+  "description": "The Lamp Camp welcomes you to stay with us when you visit Long Beach. There are many places to go for dining and entertainment.",
+  "ogImage": "https://thelampcamp.com/wp-content/uploads/2023/01/north-beach-tavern-1.png",
+  "items": [
+    {
+      "type": "heading.default",
+      "id": "29ef63b4",
+      "headings": [
+        "H2: About Long Beach"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "320b34b1",
+      "text": [
+        "Welcome to Long Beach, WA! Spend your stay visiting some of our favorite spots, we hope you love this town as much as we do!",
+        "Whether you’re looking to walk the beaches of Washington coast, forage for tasty mushrooms, dig for razor clams, check out some local music, or try coastal cuisine – the peninsula has plenty of activities to offer.",
+        "When we aren’t at The Lamp Camp, you can generally find us biking the Lewis and Clark Discovery Trail, hiking to one of the peninsula’s famous lighthouses, checking out some local music or playing pickleball down the street at The Lighthouse Resort."
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "5ab880fd",
+      "headings": [
+        "H2: BEST QUICK BITES"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "6fc2075d",
+      "headings": [
+        "H2: Do"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "ad25f58",
+      "text": [
+        "Places to see, ways to wander, and signature experiences."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "352e0773",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/north-beach-tavern-1.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "33e2ca5",
+      "headings": [
+        "H2: North Beach Tavern"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "4a25e09a",
+      "text": [
+        "Pizza – North Beach Tavern. They also have great live music."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "695a3493",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/the-cove-restaurant-long-beach-1.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "3418f072",
+      "headings": [
+        "H2: The Cove Restaurant"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "76ef0408",
+      "text": [
+        "Burgers – The Cove at the golf course has the best burger in town!"
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "4b04f6df",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/surfer-sands-1.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "5450fe0f",
+      "headings": [
+        "H2: Surfer Sands"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "5ffe2fb5",
+      "text": [
+        "Sandwiches / Cheesesteaks – Homemade bread daily. Enough said, right?"
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "3e1f5f3b",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/malai-thai-1.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "4bedd6c1",
+      "headings": [
+        "H2: Malai Thai Cafe"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "77dbf83c",
+      "text": [
+        "Ethnic Food – Malai Thai."
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "18db2ad",
+      "headings": [
+        "H2: BEST BREAKFAST"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "1b502ecc",
+      "text": [
+        "The best breakfast comes off the grill at The Lamp Camp!"
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "3eefcc5",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/best-breakfast-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "1cb223cf",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/best-breakfast-2-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "657b82d2",
+      "headings": [
+        "H2: BEST bars"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "2eec74ef",
+      "headings": [
+        "H2: Do"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "4e58fc55",
+      "text": [
+        "Places to see, ways to wander, and signature experiences."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "73b75ea9",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/crown-alley-irish-pub-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "34321b80",
+      "headings": [
+        "H2: Sarah’s Rusty Spur"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "7ae3ac81",
+      "text": [
+        "Good food and a view of the ocean. You’ll likely find townies & spontaneous dance parties here."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "6fede620",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/long-beach-tavern-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "1396449e",
+      "headings": [
+        "H2: Long Beach Tavern"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "4f784e7a",
+      "text": [
+        "Right downtown, super popular for locals and tourists alike. Also good pizza."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "ee6250a",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/north-beach-tavern-2-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "4be6f93e",
+      "headings": [
+        "H2: The Crown Alley"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "6a735a00",
+      "text": [
+        "The best collection of whisky on the peninsula and lots of live music."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "763b67f9",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/the-pickled-fish-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "274c1193",
+      "headings": [
+        "H2: The Pickled Fish"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "60d4bcc6",
+      "text": [
+        "Live music every night, along with the best views in town and some delicious house-distilled spirits! Don’t miss out on ordering the Love Warrior Gin"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "261e27ac",
+      "headings": [
+        "H2: BEST BREWERY"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "19879ec",
+      "text": [
+        "North Jetty Brewing has great beer and they are friends of ours!"
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "350bfa3b",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/brewery-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "43f5c403",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/brewery-2-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "164f56b",
+      "headings": [
+        "H2: ACTIVITIES"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "6a39fafa",
+      "headings": [
+        "H2: things to do"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "135de2fe",
+      "text": [
+        "Places to see, ways to wander, and signature experiences."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "46ad661e",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/golf-course-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "465f5d82",
+      "headings": [
+        "H2: Golfing"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "71ff4e09",
+      "text": [
+        "The Peninsula Golf Course is a little 9 hole spot down the street from The Lamp Camp."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "608f01a2",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/biking-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "7da1d974",
+      "headings": [
+        "H2: Biking"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "78622cab",
+      "text": [
+        "The Discovery Trail is incredible, you can rent bikes downtown at Beachin’ Bicycles or Long Beach Bicycles."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "56c08dba",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/pickeball-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "4c4dbd0b",
+      "headings": [
+        "H2: Pickleball"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "693f9fda",
+      "text": [
+        "The Lighthouse Resort offers discounts for Lamp Camp guests!"
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "4c330be4",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/lighthouse-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "28220037",
+      "headings": [
+        "H2: Lighthouses"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "7e37d833",
+      "text": [
+        "The Cape Disappointment Lighthouse or the North Head Lighthouse, which has been undergoing renovations and will resume public tours starting August 22, 2019."
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "2db04825",
+      "headings": [
+        "H2: MUSEUMS"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "456ae2e9",
+      "headings": [
+        "H2: things to do"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "7a9f8dd0",
+      "text": [
+        "Places to see, ways to wander, and signature experiences."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "68afade9",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/museums-1-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "26d6f01b",
+      "headings": [
+        "H2: The Lewis and Clark Museum"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "6b0e8825",
+      "text": [
+        "Learn about the westward journey of the Lewis and Clark Expedition."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "8061f",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/museums-2-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "36ce3756",
+      "headings": [
+        "H2: Marsh’s Free Museum"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "428db7a0",
+      "text": [
+        "Is a Long Beach staple that has been around for 100+ years. They have taxidermies and oddities all over the walls, with souvenirs scattered throughout the store. We love it! Be sure to check out Jake the Alligator Man."
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "c0eef74",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/museums-3-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "558fdf85",
+      "headings": [
+        "H2: World Kite Museum"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "29ffb15e",
+      "text": [
+        "Home of the Washington State International Kite Festival | Aug. 19th – Aug. 25th"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "4306b210",
+      "headings": [
+        "H2: Events"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "4a868842",
+      "text": [
+        "The peninsula has a wide range of events and festivals throughout the year. Here are a few of our favorites:",
+        "The Washington State International Kite Festival",
+        "Jake The Alligator Man’s Birthday Celebration",
+        "The Razor Clam Festival",
+        "Rod Run to the End of the World",
+        "Coastal Celtic Music Festival",
+        "Sandsations Sand Castle Sculpting Competition",
+        "Northwest Garlic Festival"
+      ],
+      "links": [
+        {
+          "text": "The Washington State International Kite Festival",
+          "href": "http://kitefestival.com/events/wa-state-intl-kite-festival/"
+        },
+        {
+          "text": "Jake The Alligator Man’s Birthday Celebration",
+          "href": "http://jakethealligatorman.com/"
+        },
+        {
+          "text": "The Razor Clam Festival",
+          "href": "http://longbeachrazorclamfestival.com/"
+        },
+        {
+          "text": "Rod Run to the End of the World",
+          "href": "http://www.beachbarons.com/"
+        },
+        {
+          "text": "Coastal Celtic Music Festival",
+          "href": "https://www.visitlongbeachpeninsula.com/event/coastal-celtic-music-festival/https://www.visitlongbeachpeninsula.com/event/coastal-celtic-music-festival/"
+        },
+        {
+          "text": "Sandsations",
+          "href": "http://sandsationslongbeach.com/"
+        },
+        {
+          "text": "Northwest Garlic Festival",
+          "href": "https://www.nwgarlicfestival.org/"
+        }
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "487ca6dc",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/events-1-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "type": "image.default",
+      "id": "398bf266",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/events-2-1.jpg",
+          "alt": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "url": "https://thelampcamp.com/our-tribe/",
+  "title": "Campground Reviews | The Lamp CampAccessibility ToolsIncrease TextDecrease TextGrayscaleHigh ContrastNegative ContrastLight BackgroundLinks UnderlineReadable FontReset",
+  "description": "View our campground reviews here . See why other RV and Campground enthusiasts like to visit us oceanside in Long Beach, Washington.",
+  "ogImage": "https://thelampcamp.com/wp-content/uploads/2023/01/lighthouse-1.jpg",
+  "items": [
+    {
+      "type": "heading.default",
+      "id": "cbc1fa7",
+      "headings": [
+        "H2: our tribe"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "41690efd",
+      "text": [
+        "Still unsure about camping at The Lamp? Check out what people are saying about us!",
+        "Interested in joining our “Lamp Camp Ambassadors” Program? Fill out our Inquiry Form today!"
+      ],
+      "links": [
+        {
+          "text": "Inquiry Form",
+          "href": "https://thelampcamp.com/?page_id=521"
+        }
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "4b970ac8",
+      "headings": [
+        "H2: The Lamp Camp"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "5c506701",
+      "text": [
+        "#1 of 8 campgrounds in Long Beach."
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "1174c2cf",
+      "headings": [
+        "H2: 4.5"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "4951518e",
+      "text": [
+        "A 21 site oceanside campground with space for tents, RVs, vans and car campers. This location is a dream for those exploring the Pacific Northwest with private access to 28 miles of sandy beach. With renovated bathrooms and a cozy woodfire-heated clubhouse, these grounds are perfect for campers to meet one another and share stories. Come camp at the lamp!"
+      ]
+    },
+    {
+      "type": "testimonial.default",
+      "id": "42894b3d",
+      "text": [
+        "The Best Campground In Town! The Lamp Camp was one of the best camp grounds I have ever stayed at. The location is perfect, with just a little stroll to the beach. The hosts are extremely friendly and make sure to tell you good morning or ask how your stay is going so far. The amenities are top notch as well! I am looking forward to coming back when the community fire pit and clubhouse are back open!!"
+      ],
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/lighthouse-1.jpg",
+          "alt": ""
+        }
+      ]
+    }
+  ]
+}

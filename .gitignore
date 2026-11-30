@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+
+# Applicant résumés / ID photos found in the old WordPress media library. Never commit.
+_private/
+# The audit describes a privacy exposure that is still live on the WordPress site — keep it local.
+AUDIT.md
+.claude/

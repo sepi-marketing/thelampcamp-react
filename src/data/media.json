@@ -1,0 +1,531 @@
+{
+ "2023/01/Gallery-1-1.jpg": {
+  "src": "/media/2023/01/Gallery-1-1.webp",
+  "sm": "/media/2023/01/Gallery-1-1-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/Gallery-1.jpg": {
+  "src": "/media/2023/01/Gallery-1.webp",
+  "sm": "/media/2023/01/Gallery-1-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/Gallery-2-1.jpg": {
+  "src": "/media/2023/01/Gallery-2-1.webp",
+  "sm": "/media/2023/01/Gallery-2-1-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/Gallery-2.jpg": {
+  "src": "/media/2023/01/Gallery-2.webp",
+  "sm": "/media/2023/01/Gallery-2-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/Gallery-3-1.jpg": {
+  "src": "/media/2023/01/Gallery-3-1.webp",
+  "sm": "/media/2023/01/Gallery-3-1-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/Gallery-3.jpg": {
+  "src": "/media/2023/01/Gallery-3.webp",
+  "sm": "/media/2023/01/Gallery-3-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/Gallery-4-1.jpg": {
+  "src": "/media/2023/01/Gallery-4-1.webp",
+  "sm": "/media/2023/01/Gallery-4-1-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/Gallery-4.jpg": {
+  "src": "/media/2023/01/Gallery-4.webp",
+  "sm": "/media/2023/01/Gallery-4-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/Gallery-5-1.jpg": {
+  "src": "/media/2023/01/Gallery-5-1.webp",
+  "sm": "/media/2023/01/Gallery-5-1-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/Gallery-5.jpg": {
+  "src": "/media/2023/01/Gallery-5.webp",
+  "sm": "/media/2023/01/Gallery-5-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/Gallery-6-1.jpg": {
+  "src": "/media/2023/01/Gallery-6-1.webp",
+  "sm": "/media/2023/01/Gallery-6-1-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/Gallery-6.jpg": {
+  "src": "/media/2023/01/Gallery-6.webp",
+  "sm": "/media/2023/01/Gallery-6-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/THE-LAMP-CAMP-1.png": {
+  "src": "/media/2023/01/THE-LAMP-CAMP-1.webp",
+  "sm": "/media/2023/01/THE-LAMP-CAMP-1-sm.webp",
+  "w": 2000,
+  "h": 1125,
+  "png": "/media/2023/01/THE-LAMP-CAMP-1.png"
+ },
+ "2023/01/THE-LAMP-CAMP.png": {
+  "src": "/media/2023/01/THE-LAMP-CAMP.webp",
+  "sm": "/media/2023/01/THE-LAMP-CAMP-sm.webp",
+  "w": 2000,
+  "h": 1125,
+  "png": "/media/2023/01/THE-LAMP-CAMP.png"
+ },
+ "2023/01/best-breakfast-1.jpg": {
+  "src": "/media/2023/01/best-breakfast-1.webp",
+  "sm": "/media/2023/01/best-breakfast-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/best-breakfast-2-1.jpg": {
+  "src": "/media/2023/01/best-breakfast-2-1.webp",
+  "sm": "/media/2023/01/best-breakfast-2-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/best-breakfast-2.jpg": {
+  "src": "/media/2023/01/best-breakfast-2.webp",
+  "sm": "/media/2023/01/best-breakfast-2-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/best-breakfast.jpg": {
+  "src": "/media/2023/01/best-breakfast.webp",
+  "sm": "/media/2023/01/best-breakfast-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/biking-1.jpg": {
+  "src": "/media/2023/01/biking-1.webp",
+  "sm": "/media/2023/01/biking-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/biking.jpg": {
+  "src": "/media/2023/01/biking.webp",
+  "sm": "/media/2023/01/biking-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/bonfire-1-1.svg": {
+  "src": "/media/2023/01/bonfire-1-1.svg",
+  "w": 64,
+  "h": 64
+ },
+ "2023/01/brewery-1.jpg": {
+  "src": "/media/2023/01/brewery-1.webp",
+  "sm": "/media/2023/01/brewery-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/brewery-2-1.jpg": {
+  "src": "/media/2023/01/brewery-2-1.webp",
+  "sm": "/media/2023/01/brewery-2-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/brewery-2.jpg": {
+  "src": "/media/2023/01/brewery-2.webp",
+  "sm": "/media/2023/01/brewery-2-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/brewery.jpg": {
+  "src": "/media/2023/01/brewery.webp",
+  "sm": "/media/2023/01/brewery-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/club-building-1.svg": {
+  "src": "/media/2023/01/club-building-1.svg",
+  "w": 69,
+  "h": 69
+ },
+ "2023/01/cropped-TheLampCamp-NAVY-1-4-150x150-1.png": {
+  "src": "/media/2023/01/cropped-TheLampCamp-NAVY-1-4-150x150-1.webp",
+  "sm": "/media/2023/01/cropped-TheLampCamp-NAVY-1-4-150x150-1-sm.webp",
+  "w": 150,
+  "h": 150,
+  "png": "/media/2023/01/cropped-TheLampCamp-NAVY-1-4-150x150-1.png"
+ },
+ "2023/01/cropped-cropped-TheLampCamp-NAVY-1-4-150x150-1.png": {
+  "src": "/media/2023/01/cropped-cropped-TheLampCamp-NAVY-1-4-150x150-1.webp",
+  "sm": "/media/2023/01/cropped-cropped-TheLampCamp-NAVY-1-4-150x150-1-sm.webp",
+  "w": 512,
+  "h": 512,
+  "png": "/media/2023/01/cropped-cropped-TheLampCamp-NAVY-1-4-150x150-1.png"
+ },
+ "2023/01/crown-alley-irish-pub-1.jpg": {
+  "src": "/media/2023/01/crown-alley-irish-pub-1.webp",
+  "sm": "/media/2023/01/crown-alley-irish-pub-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/crown-alley-irish-pub.jpg": {
+  "src": "/media/2023/01/crown-alley-irish-pub.webp",
+  "sm": "/media/2023/01/crown-alley-irish-pub-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/events-1-1.jpg": {
+  "src": "/media/2023/01/events-1-1.webp",
+  "sm": "/media/2023/01/events-1-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/events-1.jpg": {
+  "src": "/media/2023/01/events-1.webp",
+  "sm": "/media/2023/01/events-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/events-2-1.jpg": {
+  "src": "/media/2023/01/events-2-1.webp",
+  "sm": "/media/2023/01/events-2-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/events-2.jpg": {
+  "src": "/media/2023/01/events-2.webp",
+  "sm": "/media/2023/01/events-2-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/golf-course-1.jpg": {
+  "src": "/media/2023/01/golf-course-1.webp",
+  "sm": "/media/2023/01/golf-course-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/golf-course.jpg": {
+  "src": "/media/2023/01/golf-course.webp",
+  "sm": "/media/2023/01/golf-course-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/guide-to-the-lamp-camp-10-1.jpg": {
+  "src": "/media/2023/01/guide-to-the-lamp-camp-10-1.webp",
+  "sm": "/media/2023/01/guide-to-the-lamp-camp-10-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/guide-to-the-lamp-camp-11-1.jpg": {
+  "src": "/media/2023/01/guide-to-the-lamp-camp-11-1.webp",
+  "sm": "/media/2023/01/guide-to-the-lamp-camp-11-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/guide-to-the-lamp-camp-12-1.jpg": {
+  "src": "/media/2023/01/guide-to-the-lamp-camp-12-1.webp",
+  "sm": "/media/2023/01/guide-to-the-lamp-camp-12-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/guide-to-the-lamp-camp-13-1.jpg": {
+  "src": "/media/2023/01/guide-to-the-lamp-camp-13-1.webp",
+  "sm": "/media/2023/01/guide-to-the-lamp-camp-13-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/guide-to-the-lamp-camp-14-1.jpg": {
+  "src": "/media/2023/01/guide-to-the-lamp-camp-14-1.webp",
+  "sm": "/media/2023/01/guide-to-the-lamp-camp-14-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/guide-to-the-lamp-camp-6-1.jpg": {
+  "src": "/media/2023/01/guide-to-the-lamp-camp-6-1.webp",
+  "sm": "/media/2023/01/guide-to-the-lamp-camp-6-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/guide-to-the-lamp-camp-7-1.jpg": {
+  "src": "/media/2023/01/guide-to-the-lamp-camp-7-1.webp",
+  "sm": "/media/2023/01/guide-to-the-lamp-camp-7-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/guide-to-the-lamp-camp-8-1.jpg": {
+  "src": "/media/2023/01/guide-to-the-lamp-camp-8-1.webp",
+  "sm": "/media/2023/01/guide-to-the-lamp-camp-8-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/guide-to-the-lamp-camp-9-1.jpg": {
+  "src": "/media/2023/01/guide-to-the-lamp-camp-9-1.webp",
+  "sm": "/media/2023/01/guide-to-the-lamp-camp-9-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/herb-1.svg": {
+  "src": "/media/2023/01/herb-1.svg",
+  "w": 64,
+  "h": 64
+ },
+ "2023/01/kitchen-1-1.svg": {
+  "src": "/media/2023/01/kitchen-1-1.svg",
+  "w": 2000,
+  "h": 2000
+ },
+ "2023/01/lamp-camp-2-1.jpg": {
+  "src": "/media/2023/01/lamp-camp-2-1.webp",
+  "sm": "/media/2023/01/lamp-camp-2-1-sm.webp",
+  "w": 411,
+  "h": 577
+ },
+ "2023/01/lamp-camp-2.jpg": {
+  "src": "/media/2023/01/lamp-camp-2.webp",
+  "sm": "/media/2023/01/lamp-camp-2-sm.webp",
+  "w": 411,
+  "h": 577
+ },
+ "2023/01/lamp-camp-3-1.jpg": {
+  "src": "/media/2023/01/lamp-camp-3-1.webp",
+  "sm": "/media/2023/01/lamp-camp-3-1-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/lamp-camp-3.jpg": {
+  "src": "/media/2023/01/lamp-camp-3.webp",
+  "sm": "/media/2023/01/lamp-camp-3-sm.webp",
+  "w": 400,
+  "h": 400
+ },
+ "2023/01/lighthouse-1.jpg": {
+  "src": "/media/2023/01/lighthouse-1.webp",
+  "sm": "/media/2023/01/lighthouse-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/lighthouse.jpg": {
+  "src": "/media/2023/01/lighthouse.webp",
+  "sm": "/media/2023/01/lighthouse-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/long-beach-tavern-1.jpg": {
+  "src": "/media/2023/01/long-beach-tavern-1.webp",
+  "sm": "/media/2023/01/long-beach-tavern-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/long-beach-tavern.jpg": {
+  "src": "/media/2023/01/long-beach-tavern.webp",
+  "sm": "/media/2023/01/long-beach-tavern-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/mail-us.json": {
+  "src": "/media/2023/01/mail-us.json"
+ },
+ "2023/01/malai-thai-1.png": {
+  "src": "/media/2023/01/malai-thai-1.webp",
+  "sm": "/media/2023/01/malai-thai-1-sm.webp",
+  "w": 300,
+  "h": 300,
+  "png": "/media/2023/01/malai-thai-1.png"
+ },
+ "2023/01/malai-thai.png": {
+  "src": "/media/2023/01/malai-thai.webp",
+  "sm": "/media/2023/01/malai-thai-sm.webp",
+  "w": 300,
+  "h": 300,
+  "png": "/media/2023/01/malai-thai.png"
+ },
+ "2023/01/map-1.svg": {
+  "src": "/media/2023/01/map-1.svg",
+  "w": 100,
+  "h": 100
+ },
+ "2023/01/museums-1-1.jpg": {
+  "src": "/media/2023/01/museums-1-1.webp",
+  "sm": "/media/2023/01/museums-1-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/museums-1.jpg": {
+  "src": "/media/2023/01/museums-1.webp",
+  "sm": "/media/2023/01/museums-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/museums-2-1.jpg": {
+  "src": "/media/2023/01/museums-2-1.webp",
+  "sm": "/media/2023/01/museums-2-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/museums-2.jpg": {
+  "src": "/media/2023/01/museums-2.webp",
+  "sm": "/media/2023/01/museums-2-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/museums-3-1.jpg": {
+  "src": "/media/2023/01/museums-3-1.webp",
+  "sm": "/media/2023/01/museums-3-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/museums-3.jpg": {
+  "src": "/media/2023/01/museums-3.webp",
+  "sm": "/media/2023/01/museums-3-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/north-beach-tavern-1.png": {
+  "src": "/media/2023/01/north-beach-tavern-1.webp",
+  "sm": "/media/2023/01/north-beach-tavern-1-sm.webp",
+  "w": 300,
+  "h": 300,
+  "png": "/media/2023/01/north-beach-tavern-1.png"
+ },
+ "2023/01/north-beach-tavern-2-1.jpg": {
+  "src": "/media/2023/01/north-beach-tavern-2-1.webp",
+  "sm": "/media/2023/01/north-beach-tavern-2-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/north-beach-tavern-2.jpg": {
+  "src": "/media/2023/01/north-beach-tavern-2.webp",
+  "sm": "/media/2023/01/north-beach-tavern-2-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/north-beach-tavern.png": {
+  "src": "/media/2023/01/north-beach-tavern.webp",
+  "sm": "/media/2023/01/north-beach-tavern-sm.webp",
+  "w": 300,
+  "h": 300,
+  "png": "/media/2023/01/north-beach-tavern.png"
+ },
+ "2023/01/partners-1.jpg": {
+  "src": "/media/2023/01/partners-1.webp",
+  "sm": "/media/2023/01/partners-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/partners-2-1.jpg": {
+  "src": "/media/2023/01/partners-2-1.webp",
+  "sm": "/media/2023/01/partners-2-1-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/partners-2.jpg": {
+  "src": "/media/2023/01/partners-2.webp",
+  "sm": "/media/2023/01/partners-2-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/partners.jpg": {
+  "src": "/media/2023/01/partners.webp",
+  "sm": "/media/2023/01/partners-sm.webp",
+  "w": 600,
+  "h": 600
+ },
+ "2023/01/pickeball-1.jpg": {
+  "src": "/media/2023/01/pickeball-1.webp",
+  "sm": "/media/2023/01/pickeball-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/pickeball.jpg": {
+  "src": "/media/2023/01/pickeball.webp",
+  "sm": "/media/2023/01/pickeball-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/picnic-1.svg": {
+  "src": "/media/2023/01/picnic-1.svg",
+  "w": 64,
+  "h": 64
+ },
+ "2023/01/production-ID_5192705.mp4": {
+  "src": "/media/2023/01/production-ID_5192705.mp4",
+  "sm": "/media/2023/01/production-ID_5192705-sm.mp4",
+  "poster": "/media/2023/01/production-ID_5192705-poster.webp"
+ },
+ "2023/01/restrooms-1.svg": {
+  "src": "/media/2023/01/restrooms-1.svg",
+  "w": 512,
+  "h": 512
+ },
+ "2023/01/surfer-sands-1.png": {
+  "src": "/media/2023/01/surfer-sands-1.webp",
+  "sm": "/media/2023/01/surfer-sands-1-sm.webp",
+  "w": 300,
+  "h": 300,
+  "png": "/media/2023/01/surfer-sands-1.png"
+ },
+ "2023/01/surfer-sands.png": {
+  "src": "/media/2023/01/surfer-sands.webp",
+  "sm": "/media/2023/01/surfer-sands-sm.webp",
+  "w": 300,
+  "h": 300,
+  "png": "/media/2023/01/surfer-sands.png"
+ },
+ "2023/01/the-cove-restaurant-long-beach-1.png": {
+  "src": "/media/2023/01/the-cove-restaurant-long-beach-1.webp",
+  "sm": "/media/2023/01/the-cove-restaurant-long-beach-1-sm.webp",
+  "w": 300,
+  "h": 300,
+  "png": "/media/2023/01/the-cove-restaurant-long-beach-1.png"
+ },
+ "2023/01/the-pickled-fish-1.jpg": {
+  "src": "/media/2023/01/the-pickled-fish-1.webp",
+  "sm": "/media/2023/01/the-pickled-fish-1-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/the-pickled-fish.jpg": {
+  "src": "/media/2023/01/the-pickled-fish.webp",
+  "sm": "/media/2023/01/the-pickled-fish-sm.webp",
+  "w": 300,
+  "h": 300
+ },
+ "2023/01/white-logo-1.png": {
+  "src": "/media/2023/01/white-logo-1.webp",
+  "sm": "/media/2023/01/white-logo-1-sm.webp",
+  "w": 84,
+  "h": 134,
+  "png": "/media/2023/01/white-logo-1.png"
+ },
+ "2023/01/wifi-1.svg": {
+  "src": "/media/2023/01/wifi-1.svg",
+  "w": 24,
+  "h": 24
+ },
+ "2024/03/298806851_10227916974859612_3274172076645806283_n.jpg": {
+  "src": "/media/2024/03/298806851_10227916974859612_3274172076645806283_n.webp",
+  "sm": "/media/2024/03/298806851_10227916974859612_3274172076645806283_n-sm.webp",
+  "w": 2000,
+  "h": 1500
+ },
+ "2024/03/Lamp-Camp_PROOF-01-approved-8-2-21.jpg": {
+  "src": "/media/2024/03/Lamp-Camp_PROOF-01-approved-8-2-21.webp",
+  "sm": "/media/2024/03/Lamp-Camp_PROOF-01-approved-8-2-21-sm.webp",
+  "w": 2000,
+  "h": 779
+ },
+ "2024/03/qr.png": {
+  "src": "/media/2024/03/qr.webp",
+  "sm": "/media/2024/03/qr-sm.webp",
+  "w": 2000,
+  "h": 2000,
+  "png": "/media/2024/03/qr.png"
+ }
+}

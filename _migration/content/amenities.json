@@ -1,0 +1,129 @@
+{
+  "url": "https://thelampcamp.com/amenities/",
+  "title": "Our RV Park | The Lamp CampAccessibility ToolsIncrease TextDecrease TextGrayscaleHigh ContrastNegative ContrastLight BackgroundLinks UnderlineReadable FontReset",
+  "description": "We hope to provide and RV Park where people can meet one another to enjoy the outdoors and relax in a vacation setting.",
+  "ogImage": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-1-1.jpg",
+  "items": [
+    {
+      "type": "heading.default",
+      "id": "312bc980",
+      "headings": [
+        "H2: Campground Amenities"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "3c3af8fb",
+      "text": [
+        "The Lamp Camp is an oceanfront campground in Long Beach, Washington. In keeping with the belief that life should be a balance of adventure and do-nothingness we offer shelter, occasional entertainment, opportunity for learning/doing/making, and direct access to the world’s longest beach. From its spectacular coastline to the vast canopy of stars above, The Lamp Camp provides a camp-cation experience unlike any other. It is a second home to intrepid travelers and wanderers from all corners of the planet."
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "37089a42",
+      "headings": [
+        "H2: Amenities"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "44fa0226",
+      "headings": [
+        "H2: Community Clubhouse fireplace, game corner, lending library and cozy seating"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "5b14f44",
+      "text": [
+        "Private Dune Pathwith access to the beach"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "5ffdb154",
+      "text": [
+        "Community Fire Pitsfirewood available for purchase"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "65a58d74",
+      "text": [
+        "Community Kitchenwith two gas grills & a wood fired oven"
+      ]
+    },
+    {
+      "type": "heading.default",
+      "id": "d631831",
+      "headings": [
+        "H2: Free Wifi"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "7f636657",
+      "text": [
+        "Community Herb Garden"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "241591d4",
+      "text": [
+        "Newly Renovated Restroomswith hot showers (Deep Cleaned Multiple Times Daily)"
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "11770a68",
+      "text": [
+        "Picnic Tables at all sites"
+      ]
+    },
+    {
+      "type": "animated-headline.default",
+      "id": "efb73e8",
+      "headings": [
+        "H3: While staying at the Lamp Camp enjoy our entirely newly renovated RV Park, equipped with 30 RV and tent campsites. The property also offers several communal spaces for guests – an outdoor kitchen and dining area, a community lounge, outdoor fire pits, lawn games and more."
+      ]
+    },
+    {
+      "type": "text-editor.default",
+      "id": "33eebdc7",
+      "text": [
+        "Check out our FAQ page for more details."
+      ]
+    },
+    {
+      "type": "image-carousel.default",
+      "id": "3f617093",
+      "images": [
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-1-1.jpg",
+          "alt": "Gallery-1.jpg"
+        },
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-2-1.jpg",
+          "alt": "Gallery-2.jpg"
+        },
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-3-1.jpg",
+          "alt": "Gallery-3.jpg"
+        },
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-4-1.jpg",
+          "alt": "Gallery-4.jpg"
+        },
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-5-1.jpg",
+          "alt": "Gallery-5.jpg"
+        },
+        {
+          "src": "https://thelampcamp.com/wp-content/uploads/2023/01/Gallery-6-1.jpg",
+          "alt": "Gallery-6.jpg"
+        }
+      ]
+    }
+  ]
+}
